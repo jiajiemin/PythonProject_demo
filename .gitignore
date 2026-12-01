@@ -1,0 +1,16 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# Python 编译文件
+__pycache__/
+*.py[cod]
+
+# 敏感信息（如果你有包含密码、API密钥的配置文件，也在这里忽略）
+# config.ini
+# .env
